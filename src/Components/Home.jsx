@@ -50,7 +50,7 @@ const Home = () => {
           <img
             src={`${process.env.PUBLIC_URL}/me.jpg`}
             alt="ChanRithi at an ancient stone statue"
-            className="absolute inset-[13%] h-[74%] w-[74%] rounded-full border-8 border-amber-400 object-cover object-[40%_30%] shadow-2xl"
+            className="absolute inset-[13%] h-[74%] w-[74%] rounded-full border-8 border-blue-600 object-cover object-[40%_30%] shadow-2xl"
           />
         </div>
 
